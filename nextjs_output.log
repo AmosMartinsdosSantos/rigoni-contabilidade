@@ -1,0 +1,20 @@
+
+> rigoni-contabilidade@0.1.0 dev
+> next dev
+
+⚠ Port 3000 is in use by process 6508, using available port 3001 instead.
+▲ Next.js 16.2.10 (Turbopack)
+- Local:         http://localhost:3001
+- Network:       http://192.168.1.113:3001
+✓ Ready in 545ms
+⨯ Another next dev server is already running.
+
+- Local:        http://localhost:3000
+- PID:          6508
+- Dir:          C:\Users\User\rigoni-contabilidade
+- Log:          .next\dev\logs\next-development.log
+
+Run taskkill /PID 6508 /F to stop it.
+[?25h
+
+C:\Users\User\rigoni-contabilidade>
